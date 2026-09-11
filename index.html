@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glen Ma - Personal Website</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header>
+        <h1>Glen Ma</h1>
+        <nav>
+            <label for="version-selector">选择页面版本：</label>
+            <select id="version-selector">
+                <option value="">加载中...</option>
+            </select>
+        </nav>
+    </header>
+
+    <main>
+        <div id="content-container">
+            <iframe id="content-frame" src="versions/default.html" frameborder="0"></iframe>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Glen Ma. All rights reserved.</p>
+    </footer>
+
+    <script src="js/switcher.js"></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品集</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            padding: 3rem;
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            min-height: 100vh;
+            margin: 0;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #4ecdc4;
+            border-bottom: 3px solid #4ecdc4;
+            padding-bottom: 0.5rem;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        .project-card {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 4px solid #4ecdc4;
+            transition: transform 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        .project-card h3 {
+            color: #333;
+            margin-top: 0;
+        }
+        .project-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+        .tag {
+            display: inline-block;
+            background: #4ecdc4;
+            color: white;
+            padding: 0.25rem 0.75rem;
+            border-radius: 15px;
+            font-size: 0.85rem;
+            margin-top: 0.5rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>💼 我的作品集</h1>
+        <p>这里展示我的项目和作品。以下是示例项目卡片，您可以根据实际情况修改。</p>
+
+        <div class="projects">
+            <div class="project-card">
+                <h3>项目 1</h3>
+                <p>这是项目 1 的简短描述。您可以在这里介绍项目的背景、目标和成果。</p>
+                <span class="tag">技术标签</span>
+            </div>
+
+            <div class="project-card">
+                <h3>项目 2</h3>
+                <p>这是项目 2 的简短描述。展示您的工作成果和技术能力。</p>
+                <span class="tag">技术标签</span>
+            </div>
+
+            <div class="project-card">
+                <h3>项目 3</h3>
+                <p>这是项目 3 的简短描述。突出您的专业技能和项目经验。</p>
+                <span class="tag">技术标签</span>
+            </div>
+
+            <div class="project-card">
+                <h3>更多项目</h3>
+                <p>您可以继续添加更多项目卡片，展示您的全部作品。</p>
+                <span class="tag">占位符</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
